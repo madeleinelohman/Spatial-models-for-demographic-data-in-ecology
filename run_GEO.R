@@ -7,6 +7,8 @@ library(rstan)
 library(sf)
 library(fields)
 
+set.seed(23)
+
 load('data/geo_data.RData')
 
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

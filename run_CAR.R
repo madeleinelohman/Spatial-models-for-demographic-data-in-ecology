@@ -10,6 +10,7 @@ library(spdep)
 library(tidyverse)
 library(corrplot)
 
+set.seed(23)
 
 load("data/CAR_data.RData")
 
