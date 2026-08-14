@@ -54,3 +54,5 @@ m <- stan(model_code=geostat_surv, data=data,
           cores=2, pars=par.geo)
 end.time = Sys.time()
 end.time - start.time
+
+# CRN: Model run errors due to apparently non-existent variable Ni (-> failure to create sampler)
