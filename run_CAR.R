@@ -88,3 +88,5 @@ m <- stan(model_code=CAR_surv, data=data,
            cores=2, pars=params)
 end.time = Sys.time()
 end.time - start.time
+
+# CRN: Model run errors due to potentially misspelled variable "spei" in code (-> semantic error)
