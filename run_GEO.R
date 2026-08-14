@@ -41,7 +41,7 @@ initf2 <- function(chain_id = 1) {
 #~~~~~~~~~~~~
 
 ### Geostatistical
-source("GEO_simple.R")
+#source("GEO_simple.R") #CRN: This does not run due to incompatible parameter names
 source("GEO_knots.R")
 
 par.geo <- c("phiG", "mu", "beta_elev", "sigma", "sigmaG", "p")
