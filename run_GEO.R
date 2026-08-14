@@ -37,7 +37,11 @@ initf2 <- function(chain_id = 1) {
 #~~~~~~~~~~~~
 # Run model
 #~~~~~~~~~~~~
+
 ### Geostatistical
+source("GEO_simple.R")
+source("GEO_knots.R")
+
 par.geo <- c("phiG", "mu", "beta_elev", "sigma", "sigmaG", "p")
 
 ni = 10000 

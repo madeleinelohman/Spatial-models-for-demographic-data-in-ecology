@@ -79,6 +79,8 @@ params <- c("sigma_nm_ad", "sigma_k_ad", "sigma_nm_j", "sigma_k_j",
 # Run model
 #~~~~~~~~~~~~
 
+source("CAR.R")
+
 start.time = Sys.time()
 m <- stan(model_code=CAR_surv, data=data, 
            chains=2, iter=2500, init=initf2,
