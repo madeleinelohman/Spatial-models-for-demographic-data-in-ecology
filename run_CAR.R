@@ -11,7 +11,7 @@ library(tidyverse)
 library(corrplot)
 
 
-load("CAR_data.RData")
+load("data/CAR_data.RData")
 
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # Run model

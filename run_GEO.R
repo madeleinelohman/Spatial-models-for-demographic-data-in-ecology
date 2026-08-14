@@ -7,7 +7,7 @@ library(rstan)
 library(sf)
 library(fields)
 
-load('geo_data.RData')
+load('data/geo_data.RData')
 
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # Run model
